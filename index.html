@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f7f9">
+<title>Login UI Upgrade | HTML CSS JS</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<main class="container">
+  <header class="header">
+    <h1>LOGIN UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="comparison" aria-label="Basic and premium login user interfaces">
+    <article class="demo">
+      <h2>BASIC LOGIN UI</h2>
+      <div class="basic-card">
+        <h3>Welcome Back</h3>
+        <p class="subheading">Login to your account</p>
+        <form id="basicForm" novalidate>
+          <div class="basic-field">
+            <label for="basicEmail">Email</label>
+            <input id="basicEmail" type="email" value="test@gmail.com" placeholder="Enter your email" required>
+          </div>
+          <div class="basic-field">
+            <label for="basicPassword">Password</label>
+            <input id="basicPassword" type="password" value="123456" placeholder="Enter your password" required>
+          </div>
+          <div class="basic-options">
+            <label class="remember"><input type="checkbox" checked> <span>Remember me</span></label>
+            <button class="text-link" type="button" data-forgot>Forgot Password?</button>
+          </div>
+          <p class="error" id="basicError" role="alert"></p>
+          <button class="basic-btn" type="submit">Login</button>
+        </form>
+        <p class="signup-copy">Don't have an account? <button class="text-link" type="button" data-signup>Sign up</button></p>
+      </div>
+    </article>
+
+    <article class="demo">
+      <h2>PREMIUM LOGIN UI</h2>
+      <div class="premium-card">
+        <div class="dot-pattern" aria-hidden="true"></div>
+        <h3>Welcome Back</h3>
+        <p class="subheading">Login to your account</p>
+        <span class="title-underline"></span>
+        <form id="premiumForm" novalidate>
+          <div class="premium-input">
+            <span class="field-icon envelope" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+            </span>
+            <input id="premiumEmail" type="email" value="test@gmail.com" placeholder=" " required>
+            <label for="premiumEmail">Email</label>
+          </div>
+          <div class="premium-input">
+            <span class="field-icon lock" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+            </span>
+            <input id="premiumPassword" type="password" value="123456" placeholder=" " required>
+            <label for="premiumPassword">Password</label>
+            <button class="toggle-password" type="button" aria-label="Show password" data-toggle="premiumPassword">
+              <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="m4 4 16 16"/></svg>
+            </button>
+          </div>
+          <div class="premium-options">
+            <label class="remember"><input type="checkbox" checked> <span>Remember me</span></label>
+            <button class="text-link" type="button" data-forgot>Forgot Password?</button>
+          </div>
+          <p class="error" id="premiumError" role="alert"></p>
+          <button class="premium-btn" type="submit"><span>Login</span><span class="arrow">→</span></button>
+        </form>
+        <div class="or-divider"><span>OR</span></div>
+        <p class="signup-copy">Don't have an account? <button class="text-link" type="button" data-signup>Sign up</button></p>
+      </div>
+    </article>
+  </section>
+
+  <p class="inspiration">Follow For More Ui Inspiration</p>
+  <div class="notice" id="notice" role="status" aria-live="polite"></div>
+  <footer>LOGIN EXPERIENCE · BASIC VS PREMIUM</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
